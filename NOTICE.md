@@ -1,0 +1,1 @@
+Portions of the barcode label logic (symbology selection, label layout, TSPL output) are derived from the Sales project by Tamer Rabee (https://github.com/tamerrabee2/Sales), proprietary, (c) 2026 Tamer Rabee. All rights reserved.
